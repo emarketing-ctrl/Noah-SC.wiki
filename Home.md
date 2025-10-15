@@ -12,7 +12,7 @@ Quick Delivery:
 • Selleck Chemicals has an established network of sophisticated warehouse systems in Europe, and Asia. No matter where you are located across the globe, if your purchased items are in stock, Selleck will initiate the shipping process within 24 hours.
 
 Please visit our site for more info 
-[[text](url)](https://www.selleckchem.com/)
+(url)](https://www.selleckchem.com/)
 
 https://github.com/user-attachments/assets/533aca16-37b9-40c0-92e7-987bcb3840e2
 
